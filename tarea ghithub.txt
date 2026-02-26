@@ -1,0 +1,27 @@
+1. ¿Qué es Git?
+
+Git es un sistema de control de versiones que permite administrar y registrar los cambios que se realizan en un proyecto, especialmente en código. Sirve para llevar un seguimiento de las distintas versiones y trabajar de forma organizada.
+
+2. ¿Cuáles son los comandos más importantes y para qué sirven?
+	•	git init: Crea un nuevo repositorio Git en un proyecto.
+	•	git add: Agrega archivos al área de preparación (staging) antes de guardarlos definitivamente.
+	•	git status: Muestra el estado actual de los archivos (modificados en staging o sin seguimiento).
+	•	git commit: Guarda los cambios preparados en el repositorio con un mensaje descriptivo.
+	•	git push: Envía los cambios al repositorio remoto.
+	•	git pull: Descarga y actualiza los cambios desde el repositorio remoto.
+	•	git clone: Crea una copia local de un repositorio que está en un servidor.
+
+3. ¿Cuál es la diferencia entre Git y GitHub?
+	•	Git es una herramienta que funciona de manera local y permite controlar versiones de un proyecto.
+	•	GitHub es una plataforma en línea que utiliza Git para alojar repositorios en la nube y facilitar el trabajo colaborativo.
+
+4. Enumere los comandos para subir cambios a un repositorio
+	1.	git status – Verifica qué archivos han sido modificados.
+	2.	git add nombre Archivo – Agrega un archivo específico.
+	3.	git add . – Agrega todos los archivos modificados.
+	4.	git commit – Guarda los cambios con un mensaje.
+	5.	git push origin nombre Rama – Sube los cambios al repositorio remoto.
+
+5. ¿Qué es una branch?
+
+Una branch (rama) es una línea de desarrollo independiente que permite trabajar en nuevas funciones o cambios sin afectar la rama principal del proyecto que normalmente se llama main.
